@@ -5,7 +5,7 @@ http://www.pointclouds.org/documentation/tutorials/correspondence_grouping.php
 
 I followed with this tutorial and changed it to adjust for RealSense camera. It has a very good result with its provided sample pcd file, but no effect for camera captured real scene object recognition. I doubt if I am not right with the parameter setting or this method has not good enough effect. I tried a lot of parameter settings for the program, but still no effect.
 
-I also found this:
+I also found this,
 
 https://www.youtube.com/watch?v=PwW22QFRz0A
 
